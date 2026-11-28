@@ -14,14 +14,14 @@
     "descuento": 25
   },
   "Lidl_mandarinas_1.39": {
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-28",
     "cadena": "Lidl",
-    "nombre": "Mandarina nacional granel",
+    "nombre": "Mandarina granel",
     "precio": 1.39,
     "descuento": 33
   },
   "Lidl_pechuga_pollo_5.69": {
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-28",
     "cadena": "Lidl",
     "nombre": "Realvalle Pechuga de pollo fileteada",
     "precio": 5.69,
