@@ -26,5 +26,12 @@
     "nombre": "Realvalle Pechuga de pollo fileteada",
     "precio": 5.69,
     "descuento": 20
+  },
+  "Mercadona_pechuga_pavo_2.75": {
+    "fecha": "2026-11-30",
+    "cadena": "Mercadona",
+    "nombre": "Pechuga pavo cocida extrafino Hacendado lonchas",
+    "precio": 2.75,
+    "descuento": 4
   }
 }
