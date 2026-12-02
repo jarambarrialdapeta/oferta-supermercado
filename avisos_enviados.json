@@ -6,13 +6,6 @@
     "precio": 2.4,
     "descuento": 4
   },
-  "Eroski_bonito_norte_9.99": {
-    "fecha": "2026-11-17",
-    "cadena": "Eroski",
-    "nombre": "Bonito Del Norte En Acimals",
-    "precio": 9.99,
-    "descuento": 25
-  },
   "Lidl_mandarinas_1.39": {
     "fecha": "2026-11-28",
     "cadena": "Lidl",
@@ -33,5 +26,19 @@
     "nombre": "Pechuga pavo cocida extrafino Hacendado lonchas",
     "precio": 2.75,
     "descuento": 4
+  },
+  "Mercadona_chorizo_leon_4.0": {
+    "fecha": "2026-12-02",
+    "cadena": "Mercadona",
+    "nombre": "Chorizo sarta dulce extra de León Hacendado",
+    "precio": 4.0,
+    "descuento": 5
+  },
+  "Eroski_bonito_norte_8.1": {
+    "fecha": "2026-12-02",
+    "cadena": "Eroski",
+    "nombre": "Bonito Del Norte En Aceite De Oliva",
+    "precio": 8.1,
+    "descuento": 50
   }
 }
