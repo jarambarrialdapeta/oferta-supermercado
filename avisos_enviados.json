@@ -21,7 +21,7 @@
     "descuento": 20
   },
   "Mercadona_pechuga_pavo_2.75": {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-05",
     "cadena": "Mercadona",
     "nombre": "Pechuga pavo cocida extrafino Hacendado lonchas",
     "precio": 2.75,
@@ -40,5 +40,12 @@
     "nombre": "Bonito Del Norte En Aceite De Oliva",
     "precio": 8.1,
     "descuento": 50
+  },
+  "Mercadona_arandanos_2.0": {
+    "fecha": "2026-12-05",
+    "cadena": "Mercadona",
+    "nombre": "Postre de soja sabor arándanos Alpro",
+    "precio": 2.0,
+    "descuento": 13
   }
 }
