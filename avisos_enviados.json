@@ -28,7 +28,7 @@
     "descuento": 4
   },
   "Mercadona_chorizo_leon_4.0": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-07",
     "cadena": "Mercadona",
     "nombre": "Chorizo sarta dulce extra de León Hacendado",
     "precio": 4.0,
@@ -47,5 +47,12 @@
     "nombre": "Postre de soja sabor arándanos Alpro",
     "precio": 2.0,
     "descuento": 13
+  },
+  "Lidl_bebida_avena_3.99": {
+    "fecha": "2026-12-07",
+    "cadena": "Lidl",
+    "nombre": "Vemondo Bebida de avena con calcio",
+    "precio": 3.99,
+    "descuento": 25
   }
 }
